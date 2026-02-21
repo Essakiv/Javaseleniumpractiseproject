@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ExtentSuite">
+
+    <listeners>
+        <listener class-name="Extentreports.ExtentreportListener"/>
+    </listeners>
+
+    <test name="ExtentTest">
+        <classes>
+            <class name="Extentreports.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>
